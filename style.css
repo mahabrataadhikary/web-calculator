@@ -1,0 +1,94 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  letter-spacing: 1px;
+  /* -webkit-tap-highlight-color: transparent; */
+
+}
+
+body{
+  min-height: 100vh;
+  max-width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(45deg, #0a0a0a, #344a69);
+}
+
+.calculator{
+  padding: 20px;
+  box-shadow: 0 0 20px #000;
+  border: 2px solid rgb(116, 114, 114);
+  border-radius: 10px;
+  /* background: #1e1e1e; */
+}
+
+.display input{
+  width: 360px;
+  border: none;
+  outline: none;
+  padding: 20px;
+  margin: 10px 0;
+  background: transparent;
+  color: #fff;
+  font-size: 35px;
+  text-align: right;
+  cursor: pointer;
+}
+
+input::placeholder{
+  color: #fff;
+}
+
+button{
+  width: 70px;
+  height: 70px;
+  margin: 10px;
+  background: transparent;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 600;
+  border: none;
+  box-shadow: -5px -6px 15px #000;
+  border-radius: 50%;
+  outline: .5px solid #313131;
+  outline-offset: 3px;
+  cursor: pointer;
+}
+
+button:active{
+  background: #000;
+  transform: translate(2px 2px);
+}
+
+.opr{
+  color: yellow;
+  background-color: #0514228d;
+  font-weight: 700;
+
+}
+
+#eqBtn{
+  background-color:#ba4ca4;
+  font-weight: 900;
+  width: 160px;
+  border-radius: 40px;
+  outline: .5px solid #ba4ca4ae;
+  outline-offset: 3px;
+}
+
+#delBtn{
+  color: tomato;
+  background-color: #0514228d;
+  font-weight: 700;
+}
+
+.watermark{
+  color: #fff;
+  text-align: center;
+  margin-top: 10px;
+  font-size: 14px;
+  opacity: 0.7;
+}
